@@ -1,169 +1,102 @@
-🇪🇬 Egypt Road Accidents Analysis
+# NTI-Road-Traffic-Accidents
+Road Traffic Accidents Data Analysis Project
 
-An End-to-End Data Analysis Project Exploring Road Accidents in Egypt.
+## Project Overview
 
-📌 Project Overview
+This project focuses on analyzing road traffic accidents in Egypt using data from 2022 to 2025 using real datasets collected from the official website of the **Central Agency for Public Mobilization and Statistics (CAPMAS)**
 
-This project focuses on analyzing road accident data in Egypt to uncover patterns, identify trends, and generate meaningful insights.
+The main goal was to turn the raw accident data into a clear and useful analysis that helps identify trends and patterns in road accidents, injuries, and deaths.
 
-The project follows an end-to-end data analysis workflow, starting with data cleaning and preprocessing, followed by Exploratory Data Analysis (EDA), SQL-based analysis, and interactive dashboard development.
+The project covers different aspects of the data, including time, governorates, gender, age groups, road users, and vehicle types.
 
-The main objective is to transform raw data into meaningful insights that help understand accident patterns and highlight important factors related to road safety.
+## Project Workflow
 
-🎯 Project Objectives
+The project followed the main stages of a data analysis workflow:
 
-Analyze road accident patterns and trends.
+- Collected and organized the available accident data.
+- Cleaned and prepared the raw data for analysis.
+- Standardized the data and handled inconsistencies.
+- Built a data model to support the analysis.
+- Analyzed accident trends across different years and categories.
+- Created interactive dashboards to present the results.
 
-Identify the most affected categories and regions.
+## Data Analysis
 
-Explore accident distribution across different dimensions.
+The analysis looks at road accident injuries and deaths from different perspectives, including:
 
-Understand relationships between different accident factors.
+- Yearly trends
+- Monthly trends
+- Governorates
+- Gender
+- Age groups
+- Road users
+- Vehicle types
+- Injuries and deaths
 
-Extract meaningful insights using SQL.
+This made it possible to compare accident patterns and identify the areas and categories with the highest numbers.
 
-Present findings through interactive dashboards.
+## Key Findings
 
-🔄 Project Workflow
+Some of the main findings from the analysis include:
 
-The project follows these main stages:
+- Road accident injuries increased from **76,362 in 2024 to 84,553 in 2025**.
+- Road accident deaths increased from **5,260 in 2024 to 5,829 in 2025**.
+- **Dakahlia** recorded the highest number of road accident injuries among the governorates in 2025, with **17,975 injuries**.
+- **October** recorded the highest number of road accident injuries in 2025, with **8,245 injuries**.
+- **March** recorded the highest number of road accident deaths in 2025, with **583 deaths**.
+- The data also shows clear differences in accident outcomes based on age, gender, road-user category, and vehicle type.
 
-Data Preparation: Organizing and preparing the available datasets.
+## Data Model
 
-Data Cleaning: Cleaning and preprocessing raw data using Python and Power Query.
+A Galaxy Schema was used to organize the data and make it easier to analyze the accident data from different dimensions.
 
-Exploratory Data Analysis (EDA): Exploring data distributions, patterns, and relationships using Python.
+## Dashboard
 
-SQL Analysis: Writing SQL queries to answer analytical questions and extract insights.
+The final dashboards bring the main results together in an interactive format, allowing users to explore accident trends and compare different categories and periods.
+### Excel Dashboard
+![Excel Dashboard](Dashboards/Excel_dashboards.png)
 
-Data Transformation: Preparing and transforming data for reporting.
+### Power BI Dashboard
+![Power BI Dashboard](Dashboards/Power%20bi_dashboards.png)
 
-Dashboard Development: Building interactive dashboards using Microsoft Excel and Power BI.
+## Tools
 
-📊 Data Analysis
+| Tool | Purpose |
+|---|---|
+| Excel | Data Storage & Organization |
+| Power Query | Data Cleaning & Transformation |
+| Power Pivot | Data Modeling |
+| Power BI | Data Visualization & Dashboard Development |
+| Python | Data Cleaning |
+| SQL | Database Design & Data Analysis |
 
-The analysis explores different aspects of road accidents, including:
-
-Accident trends over time.
-
-Accident distribution across different categories.
-
-Comparisons between different accident-related factors.
-
-Patterns and relationships within the dataset.
-
-Identifying significant trends and variations.
-
-🔍 Key Findings
-
-The analysis focuses on identifying meaningful patterns and answering important questions, including:
-
-Which categories have the highest accident-related figures?
-
-How do accident patterns change over time?
-
-What are the most significant trends in the dataset?
-
-Which factors show noticeable differences in accident outcomes?
-
-What insights can be extracted to better understand road accident patterns?
-
-📈 Dashboard Previews
-
-The project includes 6 dashboards developed using Microsoft Excel and Power BI.
-
-Microsoft Excel Dashboards
-
-
-
-Power BI Dashboards
-
-
-
-🛠️ Tools & Technologies
-
-Tool
-
-Purpose
-
-Python
-
-Data Cleaning & Exploratory Data Analysis
-
-Pandas
-
-Data Manipulation & Processing
-
-NumPy
-
-Numerical Operations
-
-Matplotlib
-
-Data Visualization
-
-Seaborn
-
-Statistical Data Visualization
-
-SQL
-
-Data Analysis & Business Insights
-
-Microsoft Excel
-
-Data Organization & Dashboard Development
-
-Power Query
-
-Data Cleaning & Transformation
-
-Power Pivot
-
-Data Modeling
-
-Power BI
-
-Interactive Dashboard Development
-
-📂 Project Structure
-
-Egypt-Road-Accidents-Analysis/
+---
+##  Project Folder Structure :
+```text
+│
+├── Data/
+│   ├── DATA 2022.pdf
+│   ├── DATA 2023.pdf
+│   ├── DATA 2024.pdf
+│   ├── DATA 2025.pdf
+│   ├── DIRTY_Data.xlsx
+│   └── Cleaning_Data+Dashboard.xlsx
 │
 ├── Dashboards/
 │   ├── Excel_dashboards.png
 │   └── Power bi_dashboards.png
 │
-├── Data/
-│
 ├── Python/
+│   └── Python cleaning.ipynb
 │
 ├── SQL/
+│   └── road_accident_analysis.sql
 │
-├── Power bi/
+├── Power BI/
+│   └── Traffic Pulse report.pbix
 │
+├── Proposal.pptx
+├── NTI_Road_Accidents_Presentation.pptx
 └── README.md
+```
 
-🚀 Project Deliverables
-
-Cleaned and prepared datasets.
-
-Python notebook for data cleaning and EDA.
-
-SQL queries for data analysis and insights.
-
-2 Microsoft Excel dashboards.
-
-4 Power BI dashboards.
-
-👨‍💻 Author
-
-Fares Alawany
-
-Aspiring Data Analyst
-
-Skills: Python | SQL | Excel | Power BI
-
-GitHub Profile
-
-⭐ If you find this project interesting, feel free to explore the repository.
