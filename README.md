@@ -1,6 +1,6 @@
 # Egypt Road Accidents Analysis | Data Analytics & Business Intelligence
 
-An end-to-end data analysis project exploring road traffic accidents in Egypt from 2022 to 2025, using official data published by the Central Agency for Public Mobilization and Statistics (CAPMAS).
+An end-to-end data analysis project exploring road traffic accidents in Egypt from 2022 to 2024, using official data published by the Central Agency for Public Mobilization and Statistics (CAPMAS).
 
 The project focuses on analyzing road accident injuries and deaths, identifying trends across time and governorates, and understanding how accident outcomes vary by gender, age groups, road users, and vehicle types.
 
